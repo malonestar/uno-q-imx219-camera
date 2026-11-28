@@ -1,0 +1,3 @@
+wp_cam
+*.png
+!docs/images/*.png
